@@ -1,16 +1,16 @@
 {
   "mappings": [
-    "/content/wknd-universal/language-masters/en:/",
-    "/content/wknd-universal/language-masters/en/:/",
-    "/content/wknd-universal/language-masters/en/:/en/",
-    "/content/wknd-universal/configuration:/.helix/config.json",
-    "/content/wknd-universal/metadata:/metadata.json",
-    "/content/wknd-universal/redirects:/redirects.json",
-    "/content/wknd-universal/placeholders:/placeholders.json",
-    "/content/wknd-universal.resource/language-masters/en/query-index.json:/en/query-index.json"
+    "/content/pbakliwal-pbakliwal-2025-12-5-10-48-21/language-masters/en:/",
+    "/content/pbakliwal-pbakliwal-2025-12-5-10-48-21/language-masters/en/:/",
+    "/content/pbakliwal-pbakliwal-2025-12-5-10-48-21/language-masters/en/:/en/",
+    "/content/pbakliwal-pbakliwal-2025-12-5-10-48-21/configuration:/.helix/config.json",
+    "/content/pbakliwal-pbakliwal-2025-12-5-10-48-21/metadata:/metadata.json",
+    "/content/pbakliwal-pbakliwal-2025-12-5-10-48-21/redirects:/redirects.json",
+    "/content/pbakliwal-pbakliwal-2025-12-5-10-48-21/placeholders:/placeholders.json",
+    "/content/pbakliwal-pbakliwal-2025-12-5-10-48-21.resource/language-masters/en/query-index.json:/en/query-index.json"
   ],
   "includes": [
-    "/content/wknd-universal/",
-    "/content/dam/wknd-universal/"
+    "/content/pbakliwal-pbakliwal-2025-12-5-10-48-21/",
+    "/content/dam/pbakliwal-pbakliwal-2025-12-5-10-48-21/"
   ]
 }
